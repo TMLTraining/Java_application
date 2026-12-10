@@ -1,2 +1,9 @@
 Hello Everyone
 Welcome to the Git session....
+
+Important git commands:
+git init
+git add
+git status
+git commit
+git push 
